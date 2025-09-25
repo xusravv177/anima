@@ -1,0 +1,43 @@
+.item{
+    width: 100px;
+    height: 100px;
+    background-color: hotpink;
+    transition: 5s;
+    animation: move 4s infinite linear;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+@keyframes move {
+    25%{
+    left: 500px;
+    top: 0;
+    background-color: blue;
+    border-radius: 0 30px;
+    
+    
+}
+
+50%{
+    left: 500px;
+    top: 500px;
+    background-color: pink;
+    border: 30px 0;
+}
+
+75%{
+    left: 0;
+    top: 500px;
+    background-color: red;
+}
+
+}
+
+.box{
+    width: 600px;
+    height: 600px;
+    border: 0 solid green;
+    margin: 100px auto;
+    position: relative;
+}
